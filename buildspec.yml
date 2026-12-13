@@ -1,0 +1,19 @@
+
+version: 0.2
+
+phases:
+  install:
+    commands:
+      - echo Installing dependencies
+
+  build:
+    commands:
+      - echo Building application
+      - mkdir -p dist
+      - cp index.html dist/
+
+artifacts:
+  base-directory: dist
+  files:
+    - '**/*'
+
